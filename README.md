@@ -80,3 +80,108 @@ ai-crm-hcp/
 │ ├── ChatUI.js
 │
 └── README.md
+
+
+---
+
+## ▶ How to Run
+
+### Backend
+
+pip install fastapi uvicorn sqlalchemy groq langgraph
+uvicorn main:app --reload
+
+
+Backend runs on:
+http://localhost:8000
+
+---
+
+### Frontend
+
+npm install
+npm start
+
+
+Runs on:
+http://localhost:3000
+
+---
+
+## 🗃 Database
+
+CREATE TABLE interactions (
+id SERIAL PRIMARY KEY,
+hcp_name VARCHAR(100),
+hospital VARCHAR(100),
+discussion TEXT,
+sentiment VARCHAR(50),
+follow_up_date DATE,
+created_at TIMESTAMP
+);
+
+
+---
+
+## 🎥 Demo Video
+
+• Frontend walkthrough  
+• LangGraph tool demo  
+• Architecture explanation  
+
+---
+
+## 📚 Learnings
+
+• AI agent design  
+• LLM integration  
+• CRM workflow  
+• Healthcare domain  
+
+---
+
+## 👩‍💻 Author
+
+Aishwarya  
+Final Year CSE Student  
+
+---
+
+## ✅ Submission
+
+• GitHub repository  
+• Task 1 demo video  
+• Task 2 QMS video  
+
+---
+
+## 🎥 Demo Video
+
+• Frontend walkthrough  
+• LangGraph tool demo  
+• Architecture explanation  
+
+---
+
+## 📚 Learnings
+
+• AI agent design  
+• LLM integration  
+• CRM workflow  
+• Healthcare domain  
+
+---
+
+## 👩‍💻 Author
+
+Aishwarya  
+
+
+---
+
+## ✅ Submission
+
+• GitHub repository  
+• Task 1 demo video  
+• Task 2 QMS video  
+
