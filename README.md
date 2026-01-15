@@ -64,4 +64,19 @@ The system uses LangGraph and Groq LLM to process interactions intelligently.
 ---
 
 ## 🏗 Project Structure
-
+ai-crm-hcp/
+│
+├── backend/
+│ ├── main.py
+│ ├── db.py
+│ ├── models.py
+│ ├── langgraph_agent.py
+│
+├── frontend/
+│ ├── src/
+│ ├── App.js
+│ ├── store.js
+│ ├── InteractionForm.js
+│ ├── ChatUI.js
+│
+└── README.md
